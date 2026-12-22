@@ -13,6 +13,8 @@ jobs:
     - uses: actions/setup-node@v6        
       with:          
         node-version: '24'
+    - name: Cd into project
+      run: cd fs-pokedex-main/
     - name: Install dependencies        
       run: npm install
     - name: Check style
