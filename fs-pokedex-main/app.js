@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 5001
 app.use(express.static('dist'))
 
 app.get('/health', (_, res) => {
-  res.send('ok')
+  res.send('ok') // added this comment here
 })
 
 const start = async () => {
